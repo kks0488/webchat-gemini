@@ -32,6 +32,7 @@
 git clone https://github.com/kks0488/webchat-gemini.git
 cd webchat-gemini
 echo "SQLite 장단점 5줄 요약" | ./gemini.py - answer.md
+echo "방금 답을 짧은 소개 문단으로 바꿔 줘" > brief.txt
 ./gemini.py brief.txt draft.md --same
 ./gemini.py brief.txt --require-mode "Pro"     # 원하는 모델이 아니면 멈춤
 ```

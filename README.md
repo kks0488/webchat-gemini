@@ -67,6 +67,7 @@ git clone https://github.com/kks0488/webchat-gemini.git
 cd webchat-gemini
 
 echo "Summarize the pros and cons of SQLite in 5 bullets" | ./gemini.py - answer.md
+echo "Turn that into a short intro paragraph" > brief.txt
 ./gemini.py brief.txt draft.md --same          # continue in the same chat
 echo 'document.title' | ./cj.py github.com -   # run JS in any tab
 ```
